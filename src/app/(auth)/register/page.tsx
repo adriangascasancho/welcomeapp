@@ -41,68 +41,68 @@ export default function RegisterPage() {
   };
 
   return (
-    <div className="min-h-screen bg-[#1a1a1a] flex items-center justify-center px-4">
+    <div className="min-h-screen bg-[var(--bg)] flex items-center justify-center px-4">
       <div className="w-full max-w-md">
         {/* Logo */}
         <Link href="/" className="flex items-center justify-center gap-3 mb-8">
-          <div className="w-12 h-12 rounded-lg bg-[#d4af37]/10 border border-[#d4af37] flex items-center justify-center text-2xl">
+          <div className="w-12 h-12 rounded-xl bg-[var(--brand)]/10 border border-[var(--brand)]/20 flex items-center justify-center text-2xl">
             🏡
           </div>
-          <span className="font-bold text-2xl text-[#d4af37]" style={{ fontFamily: 'var(--font-playfair)' }}>
+          <span className="font-bold text-2xl text-[var(--ink)]">
             WelcomeApp
           </span>
         </Link>
 
         {/* Form */}
-        <div className="bg-[#222] border border-[#333] rounded-2xl p-8">
-          <h1 className="text-2xl font-bold text-white text-center mb-6">
+        <div className="bg-white border border-[var(--border)] rounded-2xl p-8 shadow-lg">
+          <h1 className="text-2xl font-bold text-[var(--ink)] text-center mb-6">
             Crear cuenta
           </h1>
 
           {error && (
-            <div className="bg-red-500/10 border border-red-500/50 text-red-400 px-4 py-3 rounded-lg mb-6">
+            <div className="bg-red-50 border border-red-200 text-red-600 px-4 py-3 rounded-xl mb-6 text-sm">
               {error}
             </div>
           )}
 
           {success && (
-            <div className="bg-green-500/10 border border-green-500/50 text-green-400 px-4 py-3 rounded-lg mb-6">
+            <div className="bg-green-50 border border-green-200 text-green-600 px-4 py-3 rounded-xl mb-6 text-sm">
               ¡Cuenta creada! Redirigiendo al dashboard...
             </div>
           )}
 
           <form onSubmit={handleRegister} className="space-y-4">
             <div>
-              <label className="block text-white/70 text-sm mb-2">Nombre</label>
+              <label className="block text-[var(--ink)] font-medium text-sm mb-2">Nombre</label>
               <input
                 type="text"
                 value={name}
                 onChange={(e) => setName(e.target.value)}
-                className="w-full bg-[#1a1a1a] border border-[#333] text-white px-4 py-3 rounded-lg focus:outline-none focus:border-[#d4af37]"
+                className="w-full bg-[var(--bg)] border border-[var(--border)] text-[var(--ink)] px-4 py-3 rounded-xl focus:outline-none focus:border-[var(--brand)] focus:ring-2 focus:ring-[var(--brand)]/20 transition"
                 placeholder="Tu nombre"
                 required
               />
             </div>
 
             <div>
-              <label className="block text-white/70 text-sm mb-2">Email</label>
+              <label className="block text-[var(--ink)] font-medium text-sm mb-2">Email</label>
               <input
                 type="email"
                 value={email}
                 onChange={(e) => setEmail(e.target.value)}
-                className="w-full bg-[#1a1a1a] border border-[#333] text-white px-4 py-3 rounded-lg focus:outline-none focus:border-[#d4af37]"
+                className="w-full bg-[var(--bg)] border border-[var(--border)] text-[var(--ink)] px-4 py-3 rounded-xl focus:outline-none focus:border-[var(--brand)] focus:ring-2 focus:ring-[var(--brand)]/20 transition"
                 placeholder="tu@email.com"
                 required
               />
             </div>
 
             <div>
-              <label className="block text-white/70 text-sm mb-2">Contraseña</label>
+              <label className="block text-[var(--ink)] font-medium text-sm mb-2">Contraseña</label>
               <input
                 type="password"
                 value={password}
                 onChange={(e) => setPassword(e.target.value)}
-                className="w-full bg-[#1a1a1a] border border-[#333] text-white px-4 py-3 rounded-lg focus:outline-none focus:border-[#d4af37]"
+                className="w-full bg-[var(--bg)] border border-[var(--border)] text-[var(--ink)] px-4 py-3 rounded-xl focus:outline-none focus:border-[var(--brand)] focus:ring-2 focus:ring-[var(--brand)]/20 transition"
                 placeholder="Mínimo 6 caracteres"
                 minLength={6}
                 required
@@ -112,15 +112,15 @@ export default function RegisterPage() {
             <button
               type="submit"
               disabled={loading || success}
-              className="w-full bg-[#d4af37] text-black py-3 rounded-lg font-bold hover:bg-[#b8941f] transition disabled:opacity-50"
+              className="w-full bg-[var(--brand)] text-white py-3 rounded-xl font-bold hover:bg-[var(--brand-dark)] transition disabled:opacity-50 shadow-lg shadow-[var(--brand)]/25"
             >
               {loading ? "Creando cuenta..." : "Crear cuenta"}
             </button>
           </form>
 
-          <p className="text-white/50 text-center mt-6">
+          <p className="text-[var(--muted)] text-center mt-6">
             ¿Ya tienes cuenta?{" "}
-            <Link href="/login" className="text-[#d4af37] hover:underline">
+            <Link href="/login" className="text-[var(--brand)] font-semibold hover:underline">
               Inicia sesión
             </Link>
           </p>
