@@ -1,0 +1,132 @@
+{
+  "property": {
+    "name": "Casa Bella Vista",
+    "address": "Calle Principal 123, Madrid",
+    "logo": "",
+    "googleMaps": "https://maps.google.com/?q=40.4168,-3.7038",
+    "coverImage": "https://images.unsplash.com/photo-1564013799919-ab600027ffc6?w=800"
+  },
+  "sections": {
+    "welcome": {
+      "ES": "# Bienvenido a Casa Bella Vista\n\nNos alegra mucho recibirte en nuestra propiedad. Aquí encontrarás toda la información que necesitas para disfrutar de tu estancia.\n\n## Lo que incluye tu estancia:\n- WiFi de alta velocidad\n- Cocina totalmente equipada\n- Ropa de cama y toallas\n- Productos de limpieza básicos",
+      "EN": "# Welcome to Casa Bella Vista\n\nWe are delighted to welcome you to our property. Here you will find all the information you need to enjoy your stay.\n\n## What your stay includes:\n- High-speed WiFi\n- Fully equipped kitchen\n- Bed linen and towels\n- Basic cleaning products",
+      "image": "https://images.unsplash.com/photo-1564013799919-ab600027ffc6?w=800"
+    },
+    "arrival": {
+      "ES": "## Instrucciones de llegada\n\n**Dirección:** Calle Principal 123, Madrid\n\n### Cómo llegar:\n1. Desde el aeropuerto, toma el metro línea 8\n2. Baja en la estación Sol\n3. Camina 5 minutos hacia el norte\n\n### Acceso:\n- El código de la puerta principal es: **1234**\n- Las llaves están en la caja fuerte junto a la puerta\n- Código de la caja: **5678**",
+      "EN": "## Arrival Instructions\n\n**Address:** Calle Principal 123, Madrid\n\n### How to get there:\n1. From the airport, take metro line 8\n2. Get off at Sol station\n3. Walk 5 minutes north\n\n### Access:\n- The main door code is: **1234**\n- Keys are in the safe next to the door\n- Safe code: **5678**",
+      "image": "https://images.unsplash.com/photo-1558618666-fcd25c85cd64?w=800"
+    },
+    "essential": {
+      "ES": "## Información de la propiedad\n\n### Cocina\n- Cafetera Nespresso (cápsulas en el armario)\n- Microondas\n- Vitrocerámica\n- Utensilios completos\n\n### Baño\n- Secador de pelo bajo el lavabo\n- Toallas limpias en el armario\n\n### Limpieza\n- Aspiradora en el armario del pasillo\n- Productos de limpieza bajo el fregadero",
+      "EN": "## Property Information\n\n### Kitchen\n- Nespresso coffee maker (capsules in the cabinet)\n- Microwave\n- Ceramic hob\n- Complete utensils\n\n### Bathroom\n- Hair dryer under the sink\n- Clean towels in the closet\n\n### Cleaning\n- Vacuum cleaner in the hallway closet\n- Cleaning products under the sink",
+      "image": "https://images.unsplash.com/photo-1502672260266-1c1ef2d93688?w=800"
+    },
+    "before": {
+      "ES": "## Antes de irte\n\nPor favor, antes de tu salida:\n\n1. **Basura:** Saca la basura al contenedor de la esquina\n2. **Platos:** Deja los platos en el lavavajillas\n3. **Llaves:** Déjalas en la caja fuerte de la entrada\n4. **Ventanas:** Asegúrate de cerrar todas las ventanas\n5. **Luces:** Apaga todas las luces\n6. **Termostato:** Déjalo en 20°C\n\n**Check-out:** Antes de las 11:00",
+      "EN": "## Before you leave\n\nPlease, before your departure:\n\n1. **Trash:** Take the trash to the corner container\n2. **Dishes:** Leave dishes in the dishwasher\n3. **Keys:** Leave them in the entrance safe\n4. **Windows:** Make sure to close all windows\n5. **Lights:** Turn off all lights\n6. **Thermostat:** Leave it at 20°C\n\n**Check-out:** Before 11:00",
+      "image": "https://images.unsplash.com/photo-1558618666-fcd25c85cd64?w=800"
+    },
+    "wifi": {
+      "ES": "## WiFi\n\n**Red:** CasaBellaVista_5G\n\n**Contraseña:** Welcome2024!\n\n### Consejos:\n- La mejor señal está en el salón\n- Si tienes problemas, reinicia el router (armario del pasillo)\n- Velocidad: 300 Mbps",
+      "EN": "## WiFi\n\n**Network:** CasaBellaVista_5G\n\n**Password:** Welcome2024!\n\n### Tips:\n- Best signal is in the living room\n- If you have issues, restart the router (hallway closet)\n- Speed: 300 Mbps",
+      "image": "https://images.unsplash.com/photo-1544197150-b99a580bb7a8?w=800"
+    },
+    "safety": {
+      "ES": "## Normas de la casa\n\n### Prohibido:\n- Fumar dentro de la propiedad\n- Fiestas o eventos\n- Mascotas (salvo acuerdo previo)\n\n### Horarios:\n- Silencio de 22:00 a 08:00\n- Check-in: 15:00 - 21:00\n- Check-out: antes de 11:00\n\n### Seguridad:\n- Extintor en la cocina\n- Botiquín en el baño\n- Números de emergencia en la nevera",
+      "EN": "## House Rules\n\n### Prohibited:\n- Smoking inside the property\n- Parties or events\n- Pets (unless previously agreed)\n\n### Hours:\n- Quiet hours 22:00 to 08:00\n- Check-in: 15:00 - 21:00\n- Check-out: before 11:00\n\n### Safety:\n- Fire extinguisher in the kitchen\n- First aid kit in the bathroom\n- Emergency numbers on the fridge",
+      "image": "https://images.unsplash.com/photo-1558618666-fcd25c85cd64?w=800"
+    },
+    "area": {
+      "ES": "## Información de la zona\n\nLa propiedad está ubicada en una zona céntrica con fácil acceso a:\n\n- Supermercados a 2 minutos andando\n- Metro a 5 minutos\n- Restaurantes y bares en la misma calle\n- Parque del Retiro a 15 minutos",
+      "EN": "## Area Information\n\nThe property is located in a central area with easy access to:\n\n- Supermarkets 2 minutes walk\n- Metro 5 minutes away\n- Restaurants and bars on the same street\n- Retiro Park 15 minutes away",
+      "image": "https://images.unsplash.com/photo-1543783207-ec64e4d95325?w=800"
+    },
+    "contact": {
+      "ES": "## Contacto\n\n**Propietario:** Juan García\n\n**Teléfono:** +34 600 123 456\n\n**WhatsApp:** +34 600 123 456\n\n**Email:** contacto@casabellavista.com\n\n### Horario de atención:\n- Lunes a Viernes: 9:00 - 21:00\n- Fines de semana: 10:00 - 18:00\n\n*Para emergencias fuera de horario, llama al teléfono de emergencias.*",
+      "EN": "## Contact\n\n**Owner:** Juan García\n\n**Phone:** +34 600 123 456\n\n**WhatsApp:** +34 600 123 456\n\n**Email:** contacto@casabellavista.com\n\n### Business hours:\n- Monday to Friday: 9:00 - 21:00\n- Weekends: 10:00 - 18:00\n\n*For emergencies outside business hours, call the emergency phone.*",
+      "image": "https://images.unsplash.com/photo-1423666639041-f56000c27a9a?w=800"
+    },
+    "emergency": {
+      "ES": "## Emergencias\n\n### Números importantes:\n- **Emergencias generales:** 112\n- **Policía:** 091\n- **Bomberos:** 080\n- **Ambulancia:** 061\n\n### Hospital más cercano:\nHospital General\nCalle del Hospital 45\nA 10 minutos en coche\n\n### Farmacia 24h:\nFarmacia Central\nCalle Mayor 12\nA 5 minutos andando",
+      "EN": "## Emergencies\n\n### Important numbers:\n- **General emergencies:** 112\n- **Police:** 091\n- **Fire department:** 080\n- **Ambulance:** 061\n\n### Nearest hospital:\nGeneral Hospital\nCalle del Hospital 45\n10 minutes by car\n\n### 24h Pharmacy:\nCentral Pharmacy\nCalle Mayor 12\n5 minutes walk",
+      "image": "https://images.unsplash.com/photo-1519494026892-80bbd2d6fd0d?w=800"
+    },
+    "transport": {
+      "ES": "## Transporte\n\n### Metro:\n- Estación más cercana: Sol (líneas 1, 2, 3)\n- A 5 minutos andando\n\n### Autobús:\n- Parada en la esquina\n- Líneas: 1, 2, 51, 52\n\n### Taxi:\n- Parada de taxis a 100m\n- Apps recomendadas: FreeNow, Uber, Cabify\n\n### Alquiler de coches:\n- Enterprise a 500m\n- Parking público en la plaza",
+      "EN": "## Transport\n\n### Metro:\n- Nearest station: Sol (lines 1, 2, 3)\n- 5 minutes walk\n\n### Bus:\n- Stop at the corner\n- Lines: 1, 2, 51, 52\n\n### Taxi:\n- Taxi stand 100m away\n- Recommended apps: FreeNow, Uber, Cabify\n\n### Car rental:\n- Enterprise 500m away\n- Public parking in the square",
+      "image": "https://images.unsplash.com/photo-1449824913935-59a10b8d2000?w=800"
+    },
+    "parking": {
+      "ES": "## Aparcamiento\n\n### Parking privado:\nLa propiedad incluye una plaza de parking en el garaje.\n- Planta -1, plaza número 23\n- Mando del garaje en el llavero\n\n### Parking público:\nSi necesitas más plazas:\n- Parking Plaza Mayor: 2€/hora\n- Parking Centro: 1.50€/hora\n\n### Zona azul:\n- Horario de pago: 9:00 - 21:00\n- Domingos y festivos: gratis",
+      "EN": "## Parking\n\n### Private parking:\nThe property includes a parking space in the garage.\n- Floor -1, space number 23\n- Garage remote on the keychain\n\n### Public parking:\nIf you need more spaces:\n- Plaza Mayor Parking: 2€/hour\n- Centro Parking: 1.50€/hour\n\n### Blue zone:\n- Payment hours: 9:00 - 21:00\n- Sundays and holidays: free",
+      "image": "https://images.unsplash.com/photo-1506521781263-d8422e82f27a?w=800"
+    },
+    "kids": {
+      "ES": "## Niños\n\n### Equipamiento disponible:\n- Cuna plegable (armario del dormitorio)\n- Trona en la cocina\n- Protectores de enchufes instalados\n\n### Cerca de la propiedad:\n- Parque infantil a 200m\n- Zona de juegos en el Retiro\n\n### Recomendaciones:\n- Mantener productos de limpieza fuera de su alcance\n- Las ventanas tienen seguro",
+      "EN": "## Kids\n\n### Available equipment:\n- Folding crib (bedroom closet)\n- High chair in the kitchen\n- Outlet protectors installed\n\n### Near the property:\n- Playground 200m away\n- Play area in Retiro Park\n\n### Recommendations:\n- Keep cleaning products out of reach\n- Windows have safety locks",
+      "image": "https://images.unsplash.com/photo-1587654780291-39c9404d746b?w=800"
+    }
+  },
+  "areaSubs": {
+    "outdoor": {
+      "ES": "### Actividades al aire libre\n\n- **Parque del Retiro:** A 15 min. Alquiler de barcas, paseos.\n- **Casa de Campo:** Teleférico y naturaleza\n- **Madrid Río:** Senderos para correr y ciclismo",
+      "EN": "### Outdoor Activities\n\n- **Retiro Park:** 15 min away. Boat rental, walks.\n- **Casa de Campo:** Cable car and nature\n- **Madrid Río:** Running and cycling paths"
+    },
+    "food": {
+      "ES": "### Restaurantes recomendados\n\n- **La Barraca:** Paella tradicional (5 min)\n- **Casa Lucio:** Huevos rotos famosos (10 min)\n- **Mercado San Miguel:** Tapas variadas (8 min)",
+      "EN": "### Recommended Restaurants\n\n- **La Barraca:** Traditional paella (5 min)\n- **Casa Lucio:** Famous broken eggs (10 min)\n- **Mercado San Miguel:** Various tapas (8 min)"
+    },
+    "shops": {
+      "ES": "### Tiendas\n\n- **Mercadona:** Supermercado 24h a 2 min\n- **El Corte Inglés:** Centro comercial a 10 min\n- **Primark:** Ropa económica en Gran Vía",
+      "EN": "### Shops\n\n- **Mercadona:** 24h supermarket 2 min away\n- **El Corte Inglés:** Shopping center 10 min away\n- **Primark:** Budget clothing at Gran Vía"
+    },
+    "spa": {
+      "ES": "### Spa y bienestar\n\n- **Hammam Al Ándalus:** Baños árabes (15 min)\n- **Spa Hotel Wellington:** Tratamientos premium\n- **Float Madrid:** Flotación sensorial",
+      "EN": "### Spa & Wellness\n\n- **Hammam Al Ándalus:** Arab baths (15 min)\n- **Spa Hotel Wellington:** Premium treatments\n- **Float Madrid:** Sensory flotation"
+    },
+    "transport": {
+      "ES": "### Transporte público\n\n- **Metro Sol:** Líneas 1, 2, 3 a 5 min\n- **Cercanías:** Estación Sol conecta con toda la ciudad\n- **BiciMAD:** Estación de bicis a 100m",
+      "EN": "### Public Transport\n\n- **Sol Metro:** Lines 1, 2, 3 - 5 min away\n- **Cercanías:** Sol station connects the whole city\n- **BiciMAD:** Bike station 100m away"
+    },
+    "parkings": {
+      "ES": "### Parkings cercanos\n\n| Parking | Precio | Distancia |\n|---------|--------|----------|\n| Plaza Mayor | 2€/h | 200m |\n| Centro | 1.50€/h | 300m |\n| Opera | 2.50€/h | 400m |",
+      "EN": "### Nearby Parking\n\n| Parking | Price | Distance |\n|---------|-------|----------|\n| Plaza Mayor | 2€/h | 200m |\n| Centro | 1.50€/h | 300m |\n| Opera | 2.50€/h | 400m |"
+    },
+    "gear": {
+      "ES": "### Material y equipamiento\n\n- **Decathlon:** Material deportivo a 15 min\n- **Alquiler de bicis:** BiciMAD estación cercana\n- **Deportes Torres:** Equipamiento especializado",
+      "EN": "### Gear & Equipment\n\n- **Decathlon:** Sports gear 15 min away\n- **Bike rental:** BiciMAD station nearby\n- **Deportes Torres:** Specialized equipment"
+    }
+  },
+  "propertySubs": {
+    "washer": {
+      "label": {
+        "ES": "Lavadora",
+        "EN": "Washer"
+      },
+      "images": []
+    },
+    "stove": {
+      "label": {
+        "ES": "Vitrocerámica",
+        "EN": "Stovetop"
+      },
+      "images": []
+    },
+    "shutters": {
+      "label": {
+        "ES": "Persianas",
+        "EN": "Shutters"
+      },
+      "images": []
+    },
+    "ac": {
+      "label": {
+        "ES": "Aire acondicionado",
+        "EN": "Air conditioning"
+      },
+      "images": []
+    }
+  },
+  "activities": []
+}
