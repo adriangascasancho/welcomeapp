@@ -1,128 +1,58 @@
-# Welcome Guide
+# WelcomeApp Platform
 
-Aplicación web estática para crear guías de bienvenida de propiedades de alquiler vacacional.
+Plataforma SaaS para crear guías de bienvenida (Welcome Apps) para propiedades de alquiler vacacional.
 
 ## Características
 
-- **100% estática** - Funciona en GitHub Pages sin backend
-- **Multi-idioma** - Soporte para ES, EN, PT, FR, DE, IT, NL
-- **Fácil configuración** - Edita un solo archivo JSON
-- **Diseño premium** - Interfaz moderna y responsive
-- **Secciones completas** - Bienvenida, WiFi, Normas, Contacto, Emergencias, etc.
+- **Autenticación** con Supabase Auth
+- **Multi-propiedad** - Gestiona múltiples propiedades desde un dashboard
+- **7 idiomas** - ES, EN, PT, FR, DE, IT, NL
+- **15 secciones** - Bienvenida, Check-in, WiFi, Normas, Zona, Restaurantes, etc.
+- **URLs públicas** - Cada propiedad tiene su URL única `/p/tu-propiedad`
+- **Markdown** - Contenido con formato fácil de editar
 
-## Cómo usar
+## Stack
 
-### 1. Clonar o descargar
+- **Frontend**: Next.js 14 (App Router)
+- **Estilos**: Tailwind CSS
+- **Backend**: Supabase (Auth + Database)
+- **Deploy**: Vercel
 
-```bash
-git clone https://github.com/tu-usuario/welcomeapp.git
-cd welcomeapp
+## Configuración
+
+1. Clona el repositorio
+2. Instala dependencias: `npm install`
+3. Crea `.env.local` con tus credenciales de Supabase:
+
+```env
+NEXT_PUBLIC_SUPABASE_URL=tu_url
+NEXT_PUBLIC_SUPABASE_ANON_KEY=tu_key
 ```
 
-### 2. Configurar tu propiedad
+4. Ejecuta: `npm run dev`
 
-Edita el archivo `data/property.json` con la información de tu propiedad:
+## Base de datos (Supabase)
 
-```json
-{
-  "property": {
-    "name": "Nombre de tu propiedad",
-    "address": "Dirección completa",
-    "logo": "URL de tu logo (opcional)",
-    "googleMaps": "URL de Google Maps",
-    "coverImage": "URL de imagen de portada"
-  },
-  "sections": {
-    "welcome": {
-      "ES": "# Bienvenido\n\nTu mensaje de bienvenida en español...",
-      "EN": "# Welcome\n\nYour welcome message in English...",
-      "image": "URL de imagen para esta sección"
-    }
-    // ... más secciones
-  }
-}
-```
+La app usa la tabla `welcomeapp` existente con campos para:
+- Información básica (nombre, dirección, logo, Google Maps)
+- Contenido por sección en 7 idiomas
+- Imágenes por sección
+- Slug para URL pública
 
-### 3. Desplegar en GitHub Pages
+## Rutas
 
-1. Sube el proyecto a tu repositorio de GitHub
-2. Ve a Settings > Pages
-3. Selecciona la rama `main` y carpeta `/ (root)`
-4. Tu guía estará disponible en `https://tu-usuario.github.io/welcomeapp/`
+| Ruta | Descripción |
+|------|-------------|
+| `/` | Landing page |
+| `/login` | Inicio de sesión |
+| `/register` | Registro |
+| `/dashboard` | Lista de propiedades |
+| `/dashboard/new` | Crear propiedad |
+| `/dashboard/[id]` | Editar propiedad |
+| `/p/[slug]` | Vista pública de la Welcome App |
 
-## Estructura del proyecto
+## Deploy en Vercel
 
-```
-welcomeapp/
-├── index.html          # Página principal
-├── css/
-│   └── styles.css      # Estilos
-├── js/
-│   └── app.js          # Lógica de la aplicación
-├── data/
-│   └── property.json   # Configuración de tu propiedad
-├── assets/             # Carpeta para imágenes locales
-└── README.md
-```
-
-## Secciones disponibles
-
-| Clave | Descripción |
-|-------|-------------|
-| `welcome` | Mensaje de bienvenida |
-| `arrival` | Instrucciones de llegada |
-| `essential` | Información de la propiedad |
-| `before` | Antes de irte (check-out) |
-| `wifi` | Datos de WiFi |
-| `safety` | Normas de la casa |
-| `area` | Información de la zona |
-| `transport` | Transporte |
-| `contact` | Contacto del propietario |
-| `emergency` | Números de emergencia |
-| `kids` | Información para niños |
-| `parking` | Aparcamiento |
-
-## Formato del contenido
-
-El contenido usa **Markdown**, por lo que puedes usar:
-
-- `# Título` para títulos
-- `## Subtítulo` para subtítulos
-- `**negrita**` para texto en negrita
-- `- elemento` para listas
-- `[texto](url)` para enlaces
-
-## Subsecciones de la zona
-
-En `areaSubs` puedes añadir información de:
-
-- `outdoor` - Actividades al aire libre
-- `food` - Restaurantes
-- `shops` - Tiendas
-- `spa` - Spa y bienestar
-- `transport` - Transporte público
-- `parkings` - Parkings cercanos
-- `gear` - Equipamiento y material
-
-## Personalización avanzada
-
-### Añadir idiomas
-
-Edita `js/app.js` y añade el nuevo idioma en el objeto `LANGS`.
-
-### Cambiar colores
-
-Edita las variables CSS en `css/styles.css`:
-
-```css
-:root {
-  --brand: #d4af37;        /* Color principal (dorado) */
-  --brand-dark: #b8941f;   /* Color principal oscuro */
-  --bg: #f5f5f5;           /* Fondo */
-  --card: #1a1a1a;         /* Color de cards */
-}
-```
-
-## Licencia
-
-MIT - Usa este proyecto libremente para tus propiedades.
+1. Conecta el repo a Vercel
+2. Añade las variables de entorno de Supabase
+3. Deploy
